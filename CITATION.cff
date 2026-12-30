@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "PVY Lineage Predictor"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Shin"
+    given-names: "Chaemin"
+  - family-names: "Kim"
+    given-names: "Jisu"
+  - family-names: "Min"
+    given-names: "Dongjoo"
+  - family-names: "Hong"
+    given-names: "Jin-Sung"
+  - family-names: "Cho"
+    given-names: "Won Kyong"
+version: 1.0.0
+date-released: 2026-12-25
+license: MIT
+keywords:
+  - Potato virus Y
+  - lineage classification
+  - k-mer
+  - diagnostic predictor
+  - Streamlit
